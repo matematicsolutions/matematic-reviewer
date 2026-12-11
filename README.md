@@ -7,7 +7,7 @@ what is wrong, each charge anchored to `file:line`. It never rewrites and never 
 | Skill | Language | Language-specific layer |
 |---|---|---|
 | `reviewer-en` | English | English waffle, hype words and AI tropes |
-| `marko-pl-content` | Polish | Polish marketing waffle and AI tropes, spelling outdated by the 2026 reform (offline scanner) |
+| `marko-pl-content` | Polish | Polish marketing waffle and AI tropes, spelling outdated by the 2026 reform |
 | `reviewer-pt` | Portuguese (pt-BR default, pt-PT on request) | gerundism, pronominal "mesmo", variant mixing, legal terms translated word for word |
 
 All three share one format:
@@ -22,13 +22,13 @@ All three share one format:
 ```
 
 At most eight charges. The charges name the problem, not the fix: pair the reviewer with a
-writer or with [matematic-humanizer](https://github.com/matematicsolutions/matematic-humanizer)
+writer or with the matematic-humanizer plugin
 when you want the text changed.
 
 ## What it reviews
 
 Paste the text, or name a file. With neither, inside a git repository it reviews the uncommitted
-changes in `.md`, `.html` and `.txt` files (`git diff HEAD`), then the content files edited in the session. Claude asks for your permission before it runs git.
+changes in `.md`, `.html` and `.txt` files, then the content files edited in the session.
 Say "reviewer, look at this", "marko?" or "revisa isso".
 
 ## House style is a default
@@ -36,19 +36,13 @@ Say "reviewer, look at this", "marko?" or "revisa isso".
 Each edition ships one opinionated default: hyphens only, no em dash. If you give Claude your
 own style guide, yours wins. The other charges apply either way.
 
-## Install
+## Where to get it
 
-In Claude Code:
+Find Matematic Reviewer in the Claude plugin directory. In Claude Code you can also add this
+repository, matematicsolutions/matematic-reviewer, as a plugin marketplace.
 
-```
-/plugin marketplace add matematicsolutions/matematic-reviewer
-/plugin install matematic-reviewer@matematic-reviewer
-```
-
-Single-skill zips, no plugin needed, are on the MateMatic Boutique:
-[English](https://matematicsolutions.com/en/boutique/skills#skill-reviewer-en) ·
-[Polish](https://matematicsolutions.com/boutique/skille#skill-marko-pl-content) ·
-[Portuguese](https://matematicsolutions.com/pt/boutique/skills#skill-reviewer-pt)
+Single-skill zips, no plugin needed, are on the MateMatic Boutique in English, Polish and
+Portuguese.
 
 ## Data
 
@@ -58,5 +52,5 @@ other message you send it. This edition ships text files only: no scripts and no
 
 ## Licence
 
-MIT. Adapted from [julianmemberstack/marko](https://github.com/julianmemberstack/marko) (MIT);
+MIT. Adapted from Marko by julianmemberstack (GitHub: julianmemberstack/marko, MIT);
 see `NOTICE.txt` for full attribution.

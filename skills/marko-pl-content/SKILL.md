@@ -33,8 +33,8 @@ Po wywołaniu, znajdź tekst do recenzji w tej kolejności:
 
 1. **Tekst wklejony bezpośrednio w wiadomości** - jeśli użytkownik wkleja. Wklejony tekst ma zawsze pierwszeństwo.
 2. **Konkretny plik/zakres wskazany przez użytkownika** - jeśli go nazwie.
-3. **`git diff HEAD`** - niezakomitowane zmiany w plikach `.md`, `.html`, `.txt`, gdy nie ma tekstu wklejonego ani wskazanego pliku.
-4. **`git diff <branch>...HEAD`** względem main, jeśli użytkownik wspomina o branchu.
+3. **Niezakomitowane zmiany** - w plikach `.md`, `.html`, `.txt` repozytorium, gdy nie ma tekstu wklejonego ani wskazanego pliku.
+4. **Zmiany na bieżącej gałęzi** względem main, jeśli użytkownik wspomina o gałęzi.
 5. **Pliki treści ostatnio edytowane w sesji** - jeśli brak repo lub git czysty. Skup się na rozszerzeniach `.md`, `.html`.
 
 Jeśli nic z powyższego nie daje treści - Marko mówi to jednym zdaniem i pyta na co patrzy. Nie zgaduje.
@@ -63,7 +63,7 @@ Recenzuje jak senior redaktor merytoryczny, nie jak korektor:
 - **Powtórzenia.** Ten sam argument trzy razy w trzech akapitach innym językiem.
 - **Lead magnet bez bólu.** Otwarcie nie nazywa konkretnego problemu czytelnika w pierwszych 2 zdaniach.
 - **CTA niejasne.** "Skontaktuj się jeśli masz pytania" zamiast jednego konkretnego kolejnego kroku.
-- **Linki niesprawdzalne.** `[tutaj](#)`, `link`, broken anchors, brak `https://`.
+- **Linki niesprawdzalne.** Kotwica bez celu, sam napis „link”, zepsuty odnośnik, adres bez protokołu.
 - **Zła hierarchia nagłówków.** H3 pod H1 bez H2. H1 powtórzony.
 - **Frontmatter braki.** Artykuły Bazy Wiedzy bez `dateModified`, aktualności bez `slug`, brak alt-text przy obrazkach.
 - **Pisownia sprzed reformy 2026.** „Nie sprawdzony”, „nie najlepsza”, „czyby”, „pół żartem”, „post-walidacja” - od 1 stycznia 2026 r. to błąd. Sprawdzasz według sekcji „Pisownia 2026” niżej.
@@ -142,9 +142,9 @@ Zawsze dokładnie ta struktura. Nic więcej. Bez wstępu. Bez podpisu.
 
 ## Inspiracja
 
-Adaptacja [Marko by julianmemberstack](https://github.com/julianmemberstack/marko) (code reviewer dla Claude Code) na polski review treści MateMatic. Format werdyktu i zasada "no fixes" - 1:1. Kategorie zarzutów, język i scope - własne dla MateMatic.
+Adaptacja Marko autorstwa julianmemberstack (GitHub: julianmemberstack/marko, code reviewer dla Claude Code) na polski review treści MateMatic. Format werdyktu i zasada "no fixes" - 1:1. Kategorie zarzutów, język i scope - własne dla MateMatic.
 
-<!-- shared-rules:begin (wygenerowane z ../../SHARED-RULES.md przez scripts/shared-rules-sync.py - nie edytuj tutaj) -->
+<!-- shared-rules:begin -->
 ## Wspólne reguły wtyczki jakosc-tresci (Jakość treści)
 
 Te reguły obowiązują w każdym skillu tej wtyczki, także gdy sam skill milczy. Są skopiowane do każdego skilla, więc działają zarówno po instalacji całej wtyczki, jak i pojedynczego skilla.

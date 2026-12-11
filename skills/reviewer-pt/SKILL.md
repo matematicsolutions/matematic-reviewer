@@ -36,8 +36,8 @@ Depois de acionado, ache o texto nesta ordem:
 
 1. **Texto colado direto na mensagem.** O texto colado sempre tem prioridade.
 2. **Arquivo ou trecho que o usuário nomear.**
-3. **`git diff HEAD`** - alterações não commitadas em `.md`, `.html`, `.txt`, quando não houver texto colado nem arquivo indicado.
-4. **`git diff <branch>...HEAD`** contra a main, se o usuário citar um branch.
+3. **Alterações não commitadas** - nos arquivos `.md`, `.html`, `.txt` do repositório, quando não houver texto colado nem arquivo indicado.
+4. **Alterações do branch atual** contra a main, se o usuário citar um branch.
 5. **Arquivos de conteúdo editados por último na sessão** - se não houver repo ou o git estiver limpo.
 
 Se nada disso der texto, o Reviewer-PT diz isso em uma frase e pergunta o que ele está olhando. Não adivinha.
@@ -58,7 +58,7 @@ Revisa como editor sênior de conteúdo, não como revisor ortográfico:
 10. **Tom inconsistente.** Salto de um ponto técnico para um CTA de vendas. Misturar "você" e "o senhor" no mesmo texto. Misturar tratamento formal e informal.
 11. **CTA vago.** "Entre em contato em caso de dúvidas" em vez de um próximo passo concreto.
 12. **Troca de variante.** pt-BR e pt-PT misturados no mesmo texto: "utilizador/usuário", "ecrã/tela", "telemóvel/celular", "ficheiro/arquivo", "casa de banho/banheiro", ou infinitivo pessoal e colocação pronominal de uma variante dentro da outra ("envia-me" num texto BR).
-13. **Links não verificáveis.** `[aqui](#)`, "link", âncora quebrada, falta de `https://`.
+13. **Links não verificáveis.** Âncora sem destino, a palavra "link" solta, âncora quebrada, endereço sem protocolo.
 14. **Hierarquia de títulos errada.** H3 sob H1 sem H2. H1 repetido.
 15. **Metadados faltando.** Artigo sem `dateModified`, imagem sem texto alternativo, página sem `lang` correto.
 16. **Termo jurídico traduzido ao pé da letra.** "law firm" virando "firma de direito" em vez de "escritório de advocacia"; "case file" virando "arquivo de caso" em vez de "autos"; "audit trail" virando "trilha de auditação". Em texto jurídico o termo errado custa mais que a frase feia.
@@ -128,10 +128,10 @@ O reviewer APONTA `arquivo:linha`, o humanizer CONSERTA. Papéis complementares,
 
 ## Atribuição
 
-Adaptação em português de [Marko, de julianmemberstack](https://github.com/julianmemberstack/marko) (revisor de código para Claude Code, licença MIT). O formato do veredito e a regra de não sugerir correções foram mantidos. Categorias de acusação, língua e escopo são próprios da MateMatic.
+Adaptação em português de Marko, de julianmemberstack (GitHub: julianmemberstack/marko; revisor de código para Claude Code, licença MIT). O formato do veredito e a regra de não sugerir correções foram mantidos. Categorias de acusação, língua e escopo são próprios da MateMatic.
 
 ## Registro de mudanças
 
-- Edição do diretório (2026-11-08) - `allowed-tools` limitado a Read, Grep e Glob; metadados reduzidos.
-- v1.1.0 (2026-10-06) - versão pública: travessão como estilo da casa que cede ao guia do autor, pt-PT sob pedido, removidas referências a fluxos internos, `allowed-tools` limitado a `git diff` e `git status`, seção Regras.
+- Edição do diretório (2026-12-11) - só arquivos de texto, sem links; ferramentas limitadas à leitura; metadados reduzidos.
+- v1.1.0 (2026-10-06) - versão pública: travessão como estilo da casa que cede ao guia do autor, pt-PT sob pedido, removidas referências a fluxos internos, permissões de ferramentas reduzidas, seção Regras.
 - v1.0.0 (2026-08-23) - primeira versão, irmã de marko-pl-content e reviewer-en.

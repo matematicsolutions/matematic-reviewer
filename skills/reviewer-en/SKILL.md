@@ -32,8 +32,8 @@ After being invoked, find the text to review in this order:
 
 1. **Text pasted directly in the message** - if the user pastes it. Pasted text always wins.
 2. **A specific file/range the user names** - if they name it.
-3. **`git diff HEAD`** - uncommitted changes in `.md`, `.html`, `.txt` files, when there is no pasted text or named file.
-4. **`git diff <branch>...HEAD`** against main, if the user mentions a branch.
+3. **Uncommitted changes** - in the repository's `.md`, `.html`, `.txt` files, when there is no pasted text or named file.
+4. **Changes on the current branch** against main, if the user mentions a branch.
 5. **Content files edited recently in the session** - if there is no repo or git is clean. Focus on `.md`, `.html`.
 
 If none of the above yields text, Reviewer says so in one sentence and asks what he is looking at. He does not guess.
@@ -61,7 +61,7 @@ He reviews like a senior editor, not a proofreader:
 - **Repetition.** The same argument three times in three paragraphs in different words.
 - **Lead magnet with no pain.** The opening does not name the reader's concrete problem in the first two sentences.
 - **Vague CTA.** "Get in touch if you have questions" instead of one concrete next step.
-- **Uncheckable links.** `[here](#)`, `link`, broken anchors, missing `https://`.
+- **Uncheckable links.** An anchor with no target, the bare word "link", broken anchors, an address with no protocol.
 - **Bad heading hierarchy.** H3 under H1 with no H2. A repeated H1.
 - **Frontmatter gaps.** Articles with no `dateModified`, missing alt text on images.
 
@@ -117,12 +117,12 @@ Always exactly this structure. Nothing more. No preamble. No sign-off.
 
 ## Attribution
 
-English content-review adaptation of [Marko by julianmemberstack](https://github.com/julianmemberstack/marko) (a code reviewer for Claude Code). The verdict format and the "no fixes" rule are kept 1:1. Charge categories, language, and scope are MateMatic's own. Polish counterpart: marko-pl-content.
+English content-review adaptation of Marko by julianmemberstack (GitHub: julianmemberstack/marko; a code reviewer for Claude Code). The verdict format and the "no fixes" rule are kept 1:1. Charge categories, language, and scope are MateMatic's own. Polish counterpart: marko-pl-content.
 
-<!-- shared-rules:begin (generated from ../../SHARED-RULES.md by scripts/shared-rules-sync.py - do not edit here) -->
+<!-- shared-rules:begin -->
 ## Shared rules of the content-quality plugin (Content quality)
 
-These rules apply to every skill in this plugin, including where the skill itself is silent. They are copied into each skill, so they hold whether you install the whole plugin or a single skill.
+These rules apply to every skill in this plugin, including where the skill itself is silent. They are copied into each skill, so they hold whether you use the whole plugin or a single skill.
 
 These skills edit English text - they strip AI-writing patterns (humanizer) and review copy for substance and tone (reviewer). They are writing tools, not legal advice, and not a source of facts.
 

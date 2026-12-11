@@ -4,8 +4,8 @@ Od 1 stycznia 2026 r. jedynym ważnym źródłem zasad pisowni jest dokument Rad
 
 Źródła:
 
-- Komunikat RJP z pełnym wykazem zmian (serwis PWN): https://sjp.pwn.pl/zasady/komunikat-rady-jezyka-polskiego-w-sprawie-zmian-w-ortografii-od-stycznia-2026-r;3866473.html
-- Strona Rady Języka Polskiego: https://rjp.pan.pl/
+- Komunikat RJP z pełnym wykazem zmian, opublikowany w serwisie PWN w dziale „Zasady”.
+- Strona Rady Języka Polskiego przy Prezydium PAN.
 
 ## Dlaczego recenzent tego pilnuje
 
